@@ -1974,5 +1974,17 @@
     "prompt": "Use case: logo-brand. Asset type: premium SunPanel self-hosted dashboard icon, matching an existing glossy circular glass badge series. Square 1024x1024, perfectly front-facing, precisely centered circular glass disc occupying about 95% of the canvas, close margin, entire rim visible. Clear vivid tinted lacquer glass, tasteful beveled translucent double rim, smooth specular highlight along upper left and lower right, rich color in the core, slight depth and tidy contact shadow inside the disc. The surrounding canvas must be real fully transparent alpha, isolated circular perimeter, no external shadow, no checkerboard. Bold instantly legible single emblem approximately 60% of the disc diameter, sculpted with smooth surfaces and soft depth. No text, no lettering, no watermark, no decoration outside the disc, no mockup. Subject: DataWave. A single bold ivory white flowing data wave emblem across the middle, like one S-shaped signal line cresting smoothly between left and right, with a few round sample points on the curve or minimal ascending bars beneath to suggest time-series data. Bias toward a clean compact crest and three legible points rather than a dashboard pictogram. Disc is saturated ocean blue with clear cyan and cool ultramarine highlights, a defined bright beveled outer ring and deeper blue inner glass. Keep the design clearly distinct from a purple crystal badge, simple enough to identify at 32 pixels.",
     "designNote": "蓝色圆盘、白色数据波形与柱状图。",
     "revisedAt": "2026-11-26"
+  },
+  {
+    "id": "198-javsub",
+    "name": "JavSub",
+    "group": "APP",
+    "path": "icons/198-javsub.png",
+    "source": "generated",
+    "status": "ready",
+    "prompt": "Use case: logo-brand. Asset type: premium SunPanel self-hosted dashboard icon, matching an existing glossy circular glass badge series. Square 1024x1024, perfectly front-facing, precisely centered circular glass disc occupying about 98% of the canvas, close margin, entire rim visible. Clear vivid tinted lacquer glass, tasteful beveled translucent double rim, smooth specular highlight along upper left and lower right, rich ruby-crimson and warm terracotta-red color in the core, slight depth and tidy contact shadow inside the disc. The surrounding canvas must be real fully transparent alpha, isolated circular perimeter, no external shadow, no checkerboard. Bold instantly legible single emblem approximately 62% of the disc diameter, sculpted with smooth surfaces and soft depth. No text, no lettering, no watermark, no decoration outside the disc, no mockup. Subject: JavSub. A thick smoothly rounded horizontal white glazed ceramic subtitle screen frame enclosing two centered rows of pill-shaped horizontal subtitle bars (upper: short-left, long-right; lower: long-left, short-right), echoing JavSub's favicon logo and warm crimson theme. Rich white-on-crimson contrast, crisp readable silhouette at 32-64 pixels.",
+    "styleReference": "originals/bilibili.png",
+    "designNote": "绯红/暖红宝石通透玻璃圆盘、白色立体圆角字幕屏框与双行错落字幕条，呼应 JavSub 自带 favicon 与 crimson 主题色。",
+    "revisedAt": "2026-11-30"
   }
 ]

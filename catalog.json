@@ -2165,5 +2165,16 @@
     "width": 200,
     "height": 200,
     "sha256": "b5b174f2c37fb5b8227cfb88585ad23c98a3672a95077de25f6551f25e790bc4"
+  },
+  {
+    "id": "198-javsub",
+    "name": "JavSub",
+    "group": "APP",
+    "path": "icons/198-javsub.png",
+    "source": "generated",
+    "url": "https://raw.githubusercontent.com/ShowMak3r19/circular-glass-icons/main/icons/198-javsub.png",
+    "width": 200,
+    "height": 200,
+    "sha256": "013eac0098776215421a4b852a4be3b65fe2dac67398bc715196d67620dc227b"
   }
 ]
