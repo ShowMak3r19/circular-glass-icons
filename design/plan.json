@@ -1986,5 +1986,17 @@
     "styleReference": "originals/bilibili.png",
     "designNote": "绯红/暖红宝石通透玻璃圆盘、白色立体圆角字幕屏框与双行错落字幕条，呼应 JavSub 自带 favicon 与 crimson 主题色。",
     "revisedAt": "2026-11-30"
+  },
+  {
+    "id": "199-vyo",
+    "name": "Vyo",
+    "group": "APP",
+    "path": "icons/199-vyo.png",
+    "source": "generated",
+    "status": "ready",
+    "prompt": "Use case: style-transfer. Asset type: premium SunPanel self-hosted dashboard icon, matching an existing glossy circular glass badge series. Square 1024x1024, perfectly front-facing, precisely centered circular glass disc occupying about 98% of the canvas, close margin, entire rim visible. Subject reference: Vyo original app icon (pwa-512x512.png) — faithfully preserve the iconic asymmetric italicized brushed silver-ice and steel-blue beveled 3D V emblem (bold straight slightly right-tilted left arm with flat top cut and inset bevel, softly rounded bottom-left apex, wider sweeping diagonal right arm with slanted top-right tip and crisp diagonal specular sheen). Material and circular medallion reference: originals/X.png — deep smoky charcoal-slate / dark blue-obsidian translucent circular glass disc matching Vyo's dark slate palette, thick double-beveled translucent glass rim, crisp curved upper-left specular highlight arc and subtle cool lower-right rim reflection, soft tidy contact shadow inside the disc beneath the raised V. True transparent alpha outside the circular rim, no external shadow, no checkerboard, no text, no watermark.",
+    "styleReference": "originals/X.png",
+    "designNote": "参考 Vyo 原版深石板黑底与斜体银蓝金属质感 V 标志，适配圆形双斜面深烟熏通透玻璃材质。",
+    "revisedAt": "2026-12-03"
   }
 ]

@@ -2176,5 +2176,16 @@
     "width": 200,
     "height": 200,
     "sha256": "013eac0098776215421a4b852a4be3b65fe2dac67398bc715196d67620dc227b"
+  },
+  {
+    "id": "199-vyo",
+    "name": "Vyo",
+    "group": "APP",
+    "path": "icons/199-vyo.png",
+    "source": "generated",
+    "url": "https://raw.githubusercontent.com/ShowMak3r19/circular-glass-icons/main/icons/199-vyo.png",
+    "width": 200,
+    "height": 200,
+    "sha256": "6957990bbec8cb9bd5982901939ce195978df0702721d47ad73af38138f96866"
   }
 ]
