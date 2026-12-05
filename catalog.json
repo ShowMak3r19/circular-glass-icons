@@ -2187,5 +2187,16 @@
     "width": 200,
     "height": 200,
     "sha256": "6957990bbec8cb9bd5982901939ce195978df0702721d47ad73af38138f96866"
+  },
+  {
+    "id": "200-ltx-migrator",
+    "name": "LTX 洗版",
+    "group": "APP",
+    "path": "icons/200-ltx-migrator.png",
+    "source": "generated",
+    "url": "https://raw.githubusercontent.com/ShowMak3r19/circular-glass-icons/main/icons/200-ltx-migrator.png",
+    "width": 200,
+    "height": 200,
+    "sha256": "cec48ad7cffdd31215f030cfcb1ba319e2db77b24c4f874741d0742d3e3432e4"
   }
 ]

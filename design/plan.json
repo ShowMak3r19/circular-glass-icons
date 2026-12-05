@@ -1998,5 +1998,17 @@
     "styleReference": "originals/X.png",
     "designNote": "参考 Vyo 原版深石板黑底与斜体银蓝金属质感 V 标志，适配圆形双斜面深烟熏通透玻璃材质。",
     "revisedAt": "2026-12-03"
+  },
+  {
+    "id": "200-ltx-migrator",
+    "name": "LTX 洗版",
+    "group": "APP",
+    "path": "icons/200-ltx-migrator.png",
+    "source": "generated",
+    "status": "ready",
+    "prompt": "Use case: logo-brand. Asset type: premium SunPanel self-hosted dashboard icon, matching an existing glossy circular glass badge series. Square 1024x1024, perfectly front-facing, precisely centered circular glass disc occupying about 98% of the canvas, close margin, entire rim visible. Clear vivid warm amber-gold and honey-caramel tinted lacquer glass, tasteful beveled translucent double rim, smooth curved specular highlight arc along upper left and subtle warm golden inner glow along lower right, slight depth and tidy contact shadow inside the disc. The surrounding canvas must be real fully transparent alpha, isolated circular perimeter, no external shadow, no checkerboard. Bold instantly legible single emblem approximately 62% of the disc diameter, sculpted with smooth surfaces and soft depth. No text, no lettering, no watermark, no decoration outside the disc, no mockup. Subject: LTX 洗版 (Emby local-to-cloud LTX quality-upgrade migration service). A thick smoothly rounded pure white 3D glazed ceramic cloud silhouette with a crisp bold upward-pointing arrow carved up into its base, accented by a clean white four-point sparkle star floating beside the upper-right shoulder of the cloud. Rich white-on-amber contrast, crisp readable silhouette at 32-64 pixels.",
+    "styleReference": "originals/Crunchyroll.png",
+    "designNote": "暖琥珀金通透玻璃圆盘、白色立体圆润云朵与向上洗版箭头、右上角四芒质检星标，呼应 LTX 洗版服务本地迁移上云与精选升级主题。",
+    "revisedAt": "2026-12-05"
   }
 ]
