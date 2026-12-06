@@ -2198,5 +2198,16 @@
     "width": 200,
     "height": 200,
     "sha256": "cec48ad7cffdd31215f030cfcb1ba319e2db77b24c4f874741d0742d3e3432e4"
+  },
+  {
+    "id": "201-javasst",
+    "name": "Jav助手",
+    "group": "APP",
+    "path": "icons/201-javasst.png",
+    "source": "generated",
+    "url": "https://raw.githubusercontent.com/ShowMak3r19/circular-glass-icons/main/icons/201-javasst.png",
+    "width": 200,
+    "height": 200,
+    "sha256": "8a3412e13f7ef2c52ad91fba34c5e75c463d1507129b7b0e8b7d268cd8c5b37c"
   }
 ]

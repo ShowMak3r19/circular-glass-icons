@@ -2010,5 +2010,17 @@
     "styleReference": "originals/Crunchyroll.png",
     "designNote": "暖琥珀金通透玻璃圆盘、白色立体圆润云朵与向上洗版箭头、右上角四芒质检星标，呼应 LTX 洗版服务本地迁移上云与精选升级主题。",
     "revisedAt": "2026-12-05"
+  },
+  {
+    "id": "201-javasst",
+    "name": "Jav助手",
+    "group": "APP",
+    "path": "icons/201-javasst.png",
+    "source": "generated",
+    "status": "ready",
+    "prompt": "Use case: logo-brand. Asset type: premium SunPanel self-hosted dashboard icon, matching an existing glossy circular glass badge series. Square 1024x1024, perfectly front-facing, precisely centered circular glass disc occupying about 98% of the canvas, close margin, entire rim visible. Clear vivid ruby-crimson and warm terracotta-red tinted lacquer glass, tasteful beveled translucent double rim, smooth curved specular highlight arc along upper left and warm coral-red inner glow along lower right, slight depth and tidy contact shadow inside the disc. True transparent alpha outside the circular rim, no external shadow, no checkerboard, no text, no lettering, no watermark. Subject: JavAsst (Jav助手, modular media automation suite for LTX upgrading and Emby subtitles). A thick smoothly rounded pure white 3D glazed ceramic squircle media frame opening gracefully at the upper-right shoulder to cradle a crisp white four-point sparkle star, enclosing a chunky rounded centered play triangle. Rich white-on-crimson contrast, crisp readable silhouette at 32-64 pixels.",
+    "styleReference": "icons/198-javsub.png",
+    "designNote": "绯红/暖红宝石通透双斜面玻璃圆盘 + 白色 3D 釉面开口圆角播放框与右上角四芒星芒，呼应 JavAsst（Jav 助手）多模块影音自动化定位与默认 crimson 暖红主题色。",
+    "revisedAt": "2026-12-06"
   }
 ]
