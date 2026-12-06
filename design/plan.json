@@ -2022,5 +2022,17 @@
     "styleReference": "icons/198-javsub.png",
     "designNote": "绯红/暖红宝石通透双斜面玻璃圆盘 + 白色 3D 釉面礼宾服务铃与右上角四芒星芒，直观突出 JavAsst（Jav 助手）私人管家与全能自动化助手定位，延续默认 crimson 暖红主题色。",
     "revisedAt": "2026-12-06"
+  },
+  {
+    "id": "202-reader",
+    "name": "Reader",
+    "group": "APP",
+    "path": "icons/202-reader.png",
+    "source": "generated",
+    "status": "ready",
+    "prompt": "Use case: logo-brand. Asset type: premium SunPanel self-hosted dashboard icon, matching an existing glossy circular glass badge series. Square 1024x1024, perfectly front-facing, precisely centered circular glass disc occupying about 98% of the canvas, close margin, entire rim visible. Clear vivid emerald-jade and rich botanical teal-green tinted lacquer glass, tasteful beveled translucent double rim, smooth curved specular highlight arc along upper left and luminous mint-jade inner glow along lower right, slight depth and tidy contact shadow inside the disc. True transparent alpha outside the circular rim, no external shadow, no checkerboard, no text, no watermark. Subject: Reader (self-hosted web novel and ebook reader). A chunky sculpted pure white 3D glazed ceramic open book silhouette with gently arched symmetric pages, soft center spine crease, subtle rounded cover base rim, and a folded swallowtail bookmark ribbon over the top-right page. Rich white-on-emerald contrast, crisp readable silhouette at 32-64 pixels.",
+    "styleReference": "originals/WhatsApp.png",
+    "designNote": "翡翠翠玉绿通透双斜面玻璃圆盘 + 白色 3D 釉面翻开书本与右上角燕尾书签，契合护眼阅读与书香主题，并在 APP 组末尾与紫、琥珀金、红宝石色相清晰区分。",
+    "revisedAt": "2026-12-06"
   }
 ]

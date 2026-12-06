@@ -2209,5 +2209,16 @@
     "width": 200,
     "height": 200,
     "sha256": "26af49dcec3f8a06ea3ae1be047266120f71458b4d8eec45294827ee56704b6c"
+  },
+  {
+    "id": "202-reader",
+    "name": "Reader",
+    "group": "APP",
+    "path": "icons/202-reader.png",
+    "source": "generated",
+    "url": "https://raw.githubusercontent.com/ShowMak3r19/circular-glass-icons/main/icons/202-reader.png",
+    "width": 200,
+    "height": 200,
+    "sha256": "4971c48eb3f600d5f26cf9c54f634bdccb29755302ba8138cae8a61a5dc16da1"
   }
 ]
