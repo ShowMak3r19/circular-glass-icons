@@ -16,8 +16,10 @@
     "path": "icons/002-moviepilot.png",
     "source": "generated",
     "status": "ready",
-    "prompt": "Create ONE finished PNG navigation icon for \"MoviePilot\" in the category \"APP\". Use the attached reference only for visual style, not its TV symbol. Match its glossy translucent colored glass circular medallion, fine double beveled glass rim, rounded embossed 3D ceramic central symbol, soft studio highlights and subtle inner reflections. Use the established recognizable brand symbol and brand color if known; for a private or generic tool, design an original simple pictogram representing its function, with a ice blue glass disk. A single clear sculpted mark, no lettering, no caption, no surrounding objects. Front-facing perfect circle centered on a square canvas, with equal 4 percent transparent margin on all four sides; never cut off the circle. True alpha transparency outside the disk. Crisp readable silhouette at 64 pixels. Do not put the icon inside any square background, screenshot or phone mockup.",
-    "styleReference": "originals/bilibili.png"
+    "prompt": "Use case: style-transfer. Asset type: premium SunPanel self-hosted dashboard icon, matching an existing glossy circular glass badge series. Square 1024x1024, perfectly front-facing, precisely centered circular glass disc occupying about 98% of the canvas, close margin, entire rim visible. Vivid royal-violet / amethyst translucent tinted lacquer glass matching classic MoviePilot purple (#7B42FA-#8D51F9), tasteful beveled translucent double rim, smooth curved specular highlight arc along upper left and luminous violet-lavender inner glow along lower right, tidy dual-layer contact shadow inside the disc. True transparent alpha outside the circular rim, no external shadow, no checkerboard, no text, no watermark. Subject: classic MoviePilot official mark — two 180-degree rotationally symmetric open hexagonal ribbon brackets surrounding a centered softly rounded right-pointing play triangle, rendered as a chunky sculpted pure white 3D glazed ceramic emblem with crisp white-on-violet contrast and sharp readability at 32-64 pixels.",
+    "styleReference": "icons/201-javasst.png",
+    "designNote": "参考经典原版 MoviePilot 官方紫色开放式对称六边形折带与居中播放三角，采用皇家紫罗兰通透双斜面玻璃圆盘配纯白 3D 釉面立体主体，与 Jav助手 / Reader 系列材质和比例完全统一。",
+    "revisedAt": "2026-12-08"
   },
   {
     "id": "003-pve",
