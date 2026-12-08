@@ -58,8 +58,10 @@
     "path": "icons/006-matchrouter.png",
     "source": "generated",
     "status": "ready",
-    "prompt": "Create ONE finished PNG navigation icon for \"MatchRouter\" in the category \"APP\". Use the attached reference only for visual style, not its TV symbol. Match its glossy translucent colored glass circular medallion, fine double beveled glass rim, rounded embossed 3D ceramic central symbol, soft studio highlights and subtle inner reflections. Use the established recognizable brand symbol and brand color if known; for a private or generic tool, design an original simple pictogram representing its function, with a amber glass disk. A single clear sculpted mark, no lettering, no caption, no surrounding objects. Front-facing perfect circle centered on a square canvas, with equal 4 percent transparent margin on all four sides; never cut off the circle. True alpha transparency outside the disk. Crisp readable silhouette at 64 pixels. Do not put the icon inside any square background, screenshot or phone mockup.",
-    "styleReference": "originals/bilibili.png"
+    "prompt": "Use case: style-transfer. Asset type: premium SunPanel self-hosted dashboard icon, matching an existing glossy circular glass badge series. Square 1024x1024, perfectly front-facing, precisely centered circular glass disc occupying about 98% of the canvas, close margin, entire rim visible. Deep charcoal-slate obsidian blue (#111827) smoky translucent lacquer glass with crisp double beveled glass rim, smooth curved specular highlight arc along upper left and cool slate-steel inner rim glow along lower right. Subject: MatchRouter official geometric bold M monogram from match-router-icon.svg rendered as a chunky sculpted pure white 3D glazed ceramic letter with crisp micro-rounded corners and tidy contact shadow inside the disc.",
+    "styleReference": "icons/201-javasst.png",
+    "designNote": "还原 MatchRouter 官方 /match-router-icon.svg（深墨炭黑蓝 #111827 底 + 极简粗体几何纯白 M），适配双斜面烟熏炭黑蓝通透玻璃圆盘与纯白 3D 釉面厚字标。",
+    "revisedAt": "2026-12-08"
   },
   {
     "id": "007-icon",
@@ -98,8 +100,10 @@
     "path": "icons/010-icon.png",
     "source": "generated",
     "status": "ready",
-    "prompt": "Create ONE finished PNG navigation icon for \"御坂\" in the category \"APP\". Use the attached reference only for visual style, not its TV symbol. Match its glossy translucent colored glass circular medallion, fine double beveled glass rim, rounded embossed 3D ceramic central symbol, soft studio highlights and subtle inner reflections. Use the established recognizable brand symbol and brand color if known; for a private or generic tool, design an original simple pictogram representing its function, with a ice blue glass disk. A single clear sculpted mark, no lettering, no caption, no surrounding objects. Front-facing perfect circle centered on a square canvas, with equal 4 percent transparent margin on all four sides; never cut off the circle. True alpha transparency outside the disk. Crisp readable silhouette at 64 pixels. Do not put the icon inside any square background, screenshot or phone mockup. Subject clarification: anime media library, a simple orange lightning-bolt symbol (no character portrait).",
-    "styleReference": "originals/bilibili.png"
+    "prompt": "Use case: style-transfer. Asset type: premium SunPanel self-hosted dashboard icon, matching an existing glossy circular glass badge series. Square 1024x1024, perfectly front-facing, precisely centered circular glass disc occupying about 98% of the canvas, close margin, entire rim visible. Vivid sakura-rose pink translucent lacquer glass matching Misaka Danmaku brand pink (#FF6699), crisp double beveled glass rim, smooth curved upper-left specular highlight arc and luminous blush-pink inner glow along lower right. Subject: core Misaka Danmaku mark (open circular ring connected to bold rounded R plus upper-left download cloud with crisp downward arrow cutout, omitting bottom small wordmark for small-size legibility) rendered in sculpted pure white 3D glazed ceramic with tidy contact shadow.",
+    "styleReference": "icons/201-javasst.png",
+    "designNote": "参考御坂网络弹幕服务官方樱花粉原标（pwa-512x512.png），采用樱花/蔷薇粉通透双斜面玻璃圆盘 + 纯白 3D 釉面核心图形（平滑缺口圆环 + 粗体 R + 左上下载云朵及向下箭头），去掉底部小字确保 64px 清晰锐利。",
+    "revisedAt": "2026-12-08"
   },
   {
     "id": "011-momo",
@@ -262,8 +266,10 @@
     "path": "icons/026-9kg.png",
     "source": "generated",
     "status": "ready",
-    "prompt": "Create ONE finished PNG navigation icon for \"9KG\" in the category \"APP\". Use the attached reference only for visual style, not its TV symbol. Match its glossy translucent colored glass circular medallion, fine double beveled glass rim, rounded embossed 3D ceramic central symbol, soft studio highlights and subtle inner reflections. Use the established recognizable brand symbol and brand color if known; for a private or generic tool, design an original simple pictogram representing its function, with a ice blue glass disk. A single clear sculpted mark, no lettering, no caption, no surrounding objects. Front-facing perfect circle centered on a square canvas, with equal 4 percent transparent margin on all four sides; never cut off the circle. True alpha transparency outside the disk. Crisp readable silhouette at 64 pixels. Do not put the icon inside any square background, screenshot or phone mockup.",
-    "styleReference": "originals/bilibili.png"
+    "prompt": "Use case: logo-brand. Asset type: premium SunPanel self-hosted dashboard icon, matching an existing glossy circular glass badge series as a sister icon to 001-emby. Square 1024x1024, perfectly front-facing, precisely centered circular glass disc occupying about 98% of the canvas, close margin, entire rim visible. Rich deep emerald-teal jade translucent tinted lacquer glass (subtly cooler and deeper than Emby bright grass green), crisp double beveled glass rim, smooth curved upper-left specular highlight arc and luminous aquamarine-jade inner glow along lower right. Subject: Emby-style plump rounded pure white 3D glazed ceramic right-pointing play triangle accented by a refined pure white 3D glazed four-point sparkle star floating at its upper-right shoulder, with tidy dual-layer contact shadow.",
+    "styleReference": "icons/001-emby.png",
+    "designNote": "延续 Emby 绿色媒体库血统并与主 Emby（001-emby）形成恰到好处的区分：采用略深偏青碧的深翡翠绿通透双斜面玻璃圆盘 + 纯白 3D 釉面圆角播放三角，并于右上角点缀精致纯白四芒星。",
+    "revisedAt": "2026-12-08"
   },
   {
     "id": "027-msm",
@@ -354,8 +360,10 @@
     "path": "icons/035-muvyo.png",
     "source": "generated",
     "status": "ready",
-    "prompt": "Create ONE finished PNG navigation icon for \"Muvyo\" in the category \"APP\". Use the attached reference only for visual style, not its TV symbol. Match its glossy translucent colored glass circular medallion, fine double beveled glass rim, rounded embossed 3D ceramic central symbol, soft studio highlights and subtle inner reflections. Use the established recognizable brand symbol and brand color if known; for a private or generic tool, design an original simple pictogram representing its function, with a lavender glass disk. A single clear sculpted mark, no lettering, no caption, no surrounding objects. Front-facing perfect circle centered on a square canvas, with equal 4 percent transparent margin on all four sides; never cut off the circle. True alpha transparency outside the disk. Crisp readable silhouette at 64 pixels. Do not put the icon inside any square background, screenshot or phone mockup.",
-    "styleReference": "originals/bilibili.png"
+    "prompt": "Use case: style-transfer. Asset type: premium SunPanel self-hosted dashboard icon, matching 199-vyo sister style in the glossy circular glass badge series. Square 1024x1024, perfectly front-facing, precisely centered circular glass disc occupying about 98% of the canvas, close margin, entire rim visible. Deep smoky charcoal-slate translucent circular glass disc matching 199-vyo and originals/X.png, double-beveled glass rim, soft upper-left specular highlight and subtle cool lower-right reflection. Subject: Muvyo original italicized brushed silver-ice and steel-blue beveled metallic ligature MV emblem from pwa-512x512.png with diagonal specular reflections, fine inset bevel outline, and tidy contact shadow.",
+    "styleReference": "icons/199-vyo.png",
+    "designNote": "与姐妹项目 Vyo（199-vyo）完全对齐：参考 Muvyo 官方 pwa-512x512.png，采用深石板黑烟熏通透双斜面玻璃圆盘 + 忠实保留原版斜体拉丝银灰/冰蓝金属光泽连笔 MV 标志。",
+    "revisedAt": "2026-12-08"
   },
   {
     "id": "036-mr",
