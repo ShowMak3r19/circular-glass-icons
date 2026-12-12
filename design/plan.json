@@ -2044,5 +2044,17 @@
     "styleReference": "originals/WhatsApp.png",
     "designNote": "翡翠翠玉绿通透双斜面玻璃圆盘 + 白色 3D 釉面翻开书本与右上角燕尾书签，契合护眼阅读与书香主题，并在 APP 组末尾与紫、琥珀金、红宝石色相清晰区分。",
     "revisedAt": "2026-12-06"
+  },
+  {
+    "id": "203-rog-gearlink",
+    "name": "ROG 网页驱动",
+    "group": "其他工具",
+    "path": "icons/203-rog-gearlink.png",
+    "source": "generated",
+    "status": "ready",
+    "prompt": "Use case: style-transfer. Asset type: premium SunPanel self-hosted dashboard icon, matching an existing glossy circular glass badge series. Square 1024x1024, perfectly front-facing, precisely centered circular glass disc occupying about 98% of the canvas, close margin, entire rim visible. Deep smoky obsidian-charcoal and dark titanium-slate (#12161f) translucent lacquer glass with crisp fine double beveled glass rim, smooth curved specular highlight arc along upper left and cool titanium inner rim glow along lower right. True transparent alpha outside the circular rim, no external shadow, no checkerboard, no text, no lettering, no watermark. Subject: ROG Gear Link (ROG 网页驱动) — faithfully preserve the official Republic of Gamers Fearless Eye emblem rendered as a chunky sculpted pure white 3D glazed ceramic mark with crisp micro-beveled edges and soft tidy contact shadow inside the disc.",
+    "styleReference": "icons/006-matchrouter.png",
+    "designNote": "深邃曜石黑/钛灰通透双斜面玻璃圆盘 + 白色 3D 釉面 ROG 经典「败家之眼」徽标，用于华硕外设免安装网页驱动（Gear Link），与「其他工具」栏末尾蓝色 DataWave 拉开色相区分。",
+    "revisedAt": "2026-12-12"
   }
 ]

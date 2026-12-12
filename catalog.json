@@ -2220,5 +2220,16 @@
     "width": 200,
     "height": 200,
     "sha256": "4971c48eb3f600d5f26cf9c54f634bdccb29755302ba8138cae8a61a5dc16da1"
+  },
+  {
+    "id": "203-rog-gearlink",
+    "name": "ROG 网页驱动",
+    "group": "其他工具",
+    "path": "icons/203-rog-gearlink.png",
+    "source": "generated",
+    "url": "https://raw.githubusercontent.com/ShowMak3r19/circular-glass-icons/main/icons/203-rog-gearlink.png",
+    "width": 200,
+    "height": 200,
+    "sha256": "1022b63398b846a5227b9977fe1cb21734181da8b35f8fb7a7b170f7dc0f7f30"
   }
 ]
