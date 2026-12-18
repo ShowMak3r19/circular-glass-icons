@@ -2056,5 +2056,29 @@
     "styleReference": "icons/006-matchrouter.png",
     "designNote": "深邃曜石黑/钛灰通透双斜面玻璃圆盘 + 白色 3D 釉面 ROG 经典「败家之眼」徽标，用于华硕外设免安装网页驱动（Gear Link），与「其他工具」栏末尾蓝色 DataWave 拉开色相区分。",
     "revisedAt": "2026-12-12"
+  },
+  {
+    "id": "204-dmit",
+    "name": "大妈",
+    "group": "其他工具",
+    "path": "icons/204-dmit.png",
+    "source": "generated",
+    "status": "ready",
+    "prompt": "Use case: style-transfer. Asset type: premium SunPanel self-hosted dashboard icon, matching an existing glossy circular glass badge series. Square 1024x1024, perfectly front-facing, precisely centered circular glass disc occupying about 98% of the canvas, close margin, entire rim visible. Deep abyssal geek cyan-indigo / dark oceanic petrol-teal (#0A273B to #0D4B6B) translucent lacquer glass with crisp fine double beveled glass rim, smooth curved specular highlight arc along upper left and luminous ice-cyan (#26C6EC) inner rim glow along lower right. True transparent alpha outside the circular rim, no external shadow, no checkerboard, no text, no lettering, no watermark. Subject: DMIT (大妈) — extracted from official >_DMIT terminal branding, rendered as a bold chunky sculpted pure white 3D glazed ceramic terminal prompt emblem `>_` with crisp micro-rounded beveled edges and soft tidy contact shadow inside the disc.",
+    "styleReference": "icons/006-matchrouter.png",
+    "designNote": "深邃极客石油青蓝/深海靛青通透双斜面玻璃圆盘 + 居中大号纯白 3D 釉面「>_」终端提示符（提取自 DMIT 官网 >_DMIT 标志，去文字保 64px 清晰度），与「其他工具」栏右侧亮钴蓝 DataWave 拉开深浅层次。",
+    "revisedAt": "2026-12-18"
+  },
+  {
+    "id": "205-huaweicloud-grow",
+    "name": "华为云任务",
+    "group": "其他工具",
+    "path": "icons/205-huaweicloud-grow.png",
+    "source": "generated",
+    "status": "ready",
+    "prompt": "Use case: style-transfer. Asset type: premium SunPanel self-hosted dashboard icon, matching an existing glossy circular glass badge series. Square 1024x1024, perfectly front-facing, precisely centered circular glass disc occupying about 98% of the canvas, close margin, entire rim visible. Vibrant iconic Huawei crimson-vermilion red (#C7000B to #E31D2B) translucent lacquer glass with crisp fine double beveled glass rim, smooth curved specular highlight arc along upper left and luminous warm ruby-red inner rim glow along lower right. True transparent alpha outside the circular rim, no external shadow, no checkerboard, no text, no lettering, no watermark. Subject: Huawei Cloud Developer Growth Task Center (华为云任务) — faithfully sculpted pure white 3D glazed ceramic classic 8-petal Huawei fan mark paired with a tucked lower-right white 3D glazed ceramic circular task medallion featuring a crisp cut-out checkmark revealing the red glass beneath.",
+    "styleReference": "icons/201-javasst.png",
+    "designNote": "华为经典绯红/朱砂红通透双斜面玻璃圆盘 + 纯白 3D 釉面经典对称八瓣花瓣徽标与右下角镂空勾选（✓）任务小圆章，紧邻「其他工具」末尾曜石黑 ROG 网页驱动形成鲜明黑红对比。",
+    "revisedAt": "2026-12-18"
   }
 ]
