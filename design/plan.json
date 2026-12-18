@@ -2080,5 +2080,17 @@
     "styleReference": "icons/201-javasst.png",
     "designNote": "华为经典绯红/朱砂红通透双斜面玻璃圆盘 + 纯白 3D 釉面经典对称八瓣花瓣徽标与右下角镂空勾选（✓）任务小圆章，紧邻「其他工具」末尾曜石黑 ROG 网页驱动形成鲜明黑红对比。",
     "revisedAt": "2026-12-18"
+  },
+  {
+    "id": "206-lite",
+    "name": "Lite",
+    "group": "APP",
+    "path": "icons/206-lite.png",
+    "source": "generated",
+    "status": "ready",
+    "prompt": "Use case: style-transfer. Asset type: premium SunPanel self-hosted dashboard icon, matching an existing glossy circular glass badge series. Square 1024x1024, perfectly front-facing, precisely centered circular glass disc occupying about 98% of the canvas, close margin, entire rim visible. Vibrant luminous ocean-sky azure blue (#0A6DD0 to #1AA7F2) translucent lacquer glass with crisp fine double beveled glass rim, smooth curved specular highlight arc along upper left and luminous ice-cyan (#4DD2FF) inner rim glow along lower right. True transparent alpha outside the circular rim, no external shadow, no checkerboard, no text, no lettering, no watermark. Subject: Lite server monitor — extracted from official Lite three-tile L-mark with online node, rendered as three bold sculpted pure white 3D glazed ceramic rounded-square tiles arranged in an L-shape (top-left, bottom-left, bottom-right) paired with a glowing translucent emerald-green (#22D87C) 3D glass status orb in the top-right slot with soft tidy contact shadows inside the disc.",
+    "styleReference": "icons/202-reader.png",
+    "designNote": "晴空海蓝/亮钴蓝通透双斜面玻璃圆盘 + 居中纯白 3D 釉面三格 L 形圆角方块与右上角发光翡翠绿 3D 玻璃在线状态圆珠（忠实提取自 Lite 官方品牌标志），紧邻 APP 组末尾翡翠绿 Reader 形成清爽蓝绿对比。",
+    "revisedAt": "2026-12-18"
   }
 ]
