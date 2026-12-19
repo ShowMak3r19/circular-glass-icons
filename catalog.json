@@ -2264,5 +2264,16 @@
     "width": 200,
     "height": 200,
     "sha256": "a8b7b99e0a3a4c776fa6d438ffa63aaa4962ba98703fed596e0e39e0b358212f"
+  },
+  {
+    "id": "207-hwcloud-grow",
+    "name": "华为云任务管家",
+    "group": "APP",
+    "path": "icons/207-hwcloud-grow.png",
+    "source": "generated",
+    "url": "https://raw.githubusercontent.com/ShowMak3r19/circular-glass-icons/main/icons/207-hwcloud-grow.png",
+    "width": 200,
+    "height": 200,
+    "sha256": "1816c2f27247d918701f54faa794a5f85ca5fe68f3f73d8547c0ae20d4f1808f"
   }
 ]

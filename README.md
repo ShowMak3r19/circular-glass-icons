@@ -2,7 +2,7 @@
 
 独立的圆形玻璃风格图标集合，可用于网页导航、个人主页和应用启动器。
 
-覆盖清单包含 206 个不同名称；已完成 206 个，待完成 0 个。相同名称的重复导航共用图标。
+覆盖清单包含 207 个不同名称；已完成 207 个，待完成 0 个。相同名称的重复导航共用图标。
 
 ## 使用方法
 
@@ -98,6 +98,7 @@
 | <img src="icons/201-javasst.png" width="64" height="64" alt="Jav助手"> | Jav助手 | [原图地址](https://raw.githubusercontent.com/ShowMak3r19/circular-glass-icons/main/icons/201-javasst.png) |
 | <img src="icons/202-reader.png" width="64" height="64" alt="Reader"> | Reader | [原图地址](https://raw.githubusercontent.com/ShowMak3r19/circular-glass-icons/main/icons/202-reader.png) |
 | <img src="icons/206-lite.png" width="64" height="64" alt="Lite"> | Lite | [原图地址](https://raw.githubusercontent.com/ShowMak3r19/circular-glass-icons/main/icons/206-lite.png) |
+| <img src="icons/207-hwcloud-grow.png" width="64" height="64" alt="华为云任务管家"> | 华为云任务管家 | [原图地址](https://raw.githubusercontent.com/ShowMak3r19/circular-glass-icons/main/icons/207-hwcloud-grow.png) |
 
 ## AI
 

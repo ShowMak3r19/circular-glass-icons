@@ -2092,5 +2092,17 @@
     "styleReference": "icons/202-reader.png",
     "designNote": "晴空海蓝/亮钴蓝通透双斜面玻璃圆盘 + 居中纯白 3D 釉面三格 L 形圆角方块与右上角发光翡翠绿 3D 玻璃在线状态圆珠（忠实提取自 Lite 官方品牌标志），紧邻 APP 组末尾翡翠绿 Reader 形成清爽蓝绿对比。",
     "revisedAt": "2026-12-18"
+  },
+  {
+    "id": "207-hwcloud-grow",
+    "name": "华为云任务管家",
+    "group": "APP",
+    "path": "icons/207-hwcloud-grow.png",
+    "source": "generated",
+    "status": "ready",
+    "prompt": "Use case: style-transfer. Asset type: premium SunPanel self-hosted dashboard icon, matching an existing glossy circular glass badge series. Square 1024x1024, perfectly front-facing, precisely centered circular glass disc occupying about 98% of the canvas, close margin, entire rim visible. Vibrant iconic Huawei crimson-vermilion lacquer glass (#C7000B to #E31D2B) with crisp fine double beveled glass rim, smooth curved specular highlight arc along upper left and luminous warm ruby-coral inner rim glow along lower right. True transparent alpha outside the circular rim, no external shadow, no checkerboard, no text, no lettering, no watermark. Subject: Huawei Cloud Daily Task Automation Manager (华为云任务管家) — bold sculpted pure white 3D glazed ceramic clockwise refresh-clock ring with inward clock tick marks, a crisp centered checkmark inside, and a tidy four-point ceramic spark accent on the upper right with soft contact shadow inside the disc.",
+    "styleReference": "icons/205-huaweicloud-grow.png",
+    "designNote": "华为经典绯红/朱砂红通透双斜面玻璃圆盘 + 纯白 3D 釉面顺时针定时循环时钟环、居中勾选（✓）与右上角四芒星芒，呼应华为云任务管家自动调度定位，紧邻 APP 组末尾晴空蓝 Lite 形成鲜明红蓝对比，并与「其他工具」官网入口 205-huaweicloud-grow 清晰区分。",
+    "revisedAt": "2026-12-19"
   }
 ]
